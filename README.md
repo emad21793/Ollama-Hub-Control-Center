@@ -103,48 +103,6 @@ npm run build
 # Start the optimized Node custom server
 npm run start
 ```
-
----
-
-## 🐙 النشر على GitHub / Publishing to GitHub
-
-To store and manage your source code in a GitHub repository, execute the following commands in order from your workspace terminal:
-
-### 1. تهيئة مستودع جيت (Initialize Git Repository)
-```bash
-# Initialize local repo
-git init
-
-# Track all project source files (excluding node_modules / dist / auto-generated logs in .gitignore)
-git add .
-
-# Save snapshot locally
-git commit -m "feat: init Ollama Monitor Dashboard with RTL & Recharts Distribution Chart"
-```
-
-### 2. إنشاء مستودع جديد على GitHub (Create a Blank GitHub Repo)
-- Open GitHub and sign in to your dashboard.
-- Click **New** button under "Repositories".
-- Enter a repository name (e.g., `ollama-monitor-dashboard`).
-- Leave it **Public** or **Private**, and **Do not select** "Add a README", "Add .gitignore", or "Choose a license" (as they are already fully structured in this workspace).
-- Click **Create repository**.
-
-### 3. ربط ودفع الشيفرة البرمجية (Link Remote and Push)
-Copy the remote repository commands from your GitHub page, replacing the URL below with your actual credentials:
-
-```bash
-# Set main branch as default
-git branch -M main
-
-# Link your local repo to GitHub origin
-git remote add origin https://github.com/<YOUR_USERNAME>/<YOUR_REPO_NAME>.git
-
-# Push the committed code securely
-git push -u origin main
-```
-
----
-
 ## 📂 بنية المشروع / Project Structure
 
 ```text
